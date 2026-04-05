@@ -1,11 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     background-color: #f4f6f9;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
-/* Header */
 header {
     background-color: #0077cc;
     color: white;
@@ -13,35 +17,36 @@ header {
     padding: 25px;
 }
 
-/* Sections */
 section {
     background: white;
     margin: 20px auto;
     padding: 20px;
-    width: 85%;
+    width: 90%;
     max-width: 900px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-/* Headings */
 h2 {
     color: #0077cc;
     margin-bottom: 10px;
 }
 
-/* Screenshot Styling */
 .screenshot {
     display: block;
     width: 100%;
-    max-width: 800px;
+    max-width: 100%;
     height: auto;
     margin: 15px auto;
     border-radius: 8px;
     border: 1px solid #ccc;
 }
 
-/* Footer */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 footer {
     text-align: center;
     padding: 15px;
